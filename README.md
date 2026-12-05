@@ -32,6 +32,7 @@ This repository contains official logo assets for M-star in various formats and 
 - [`mstar-icon-reversed-512.png`](mstar-icon-reversed-512.png) - PNG format, 512 × 512 px, for dark backgrounds
 
 ## Usage Guidelines
+See [`mstar-brand-guidelines.pdf`](mstar-brand-guidelines.pdf) for full details on usage guidelines.
 
 ### File Formats
 
